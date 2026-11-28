@@ -71,13 +71,28 @@
 
       .absoulute {
         position: absolute;
-        left: 20px;
+        top: 0;
+        left: 0;
       }
 
       .absolute-cont {
         position: absolute;
         top: 0;
         right: 0;
+      }
+
+      .fixed {
+        position: fixed;
+        top: 0;
+        right: 0;
+        left: 0;
+        width: inherit;
+        height: 50px;
+      }
+
+      .sticky {
+        position: sticky;
+        top: 0;
       }
     </style>
   </head>
@@ -87,8 +102,8 @@
 
     <h2>1. Position: Static (Normal Flow)</h2>
     <div class="box satu">1</div>
-    <div class="box dua">2</div>
-    <div class="box tiga">3</div>
+    <div class="box dua fixed">2</div>
+    <div class="box tiga sticky">3</div>
 
     <h2>2. Position: Relative</h2>
     <div class="box satu relative">1</div>
