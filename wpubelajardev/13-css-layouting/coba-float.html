@@ -54,7 +54,7 @@
         float: right;
       }
 
-      .clearfix {
+      .clearfix::after {
         content: "";
         display: table;
         clear: both;
@@ -63,6 +63,7 @@
         background-color: #f8fafc;
         padding: 10px;
         border-radius: 8px;
+        overflow: auto; /* atau pake clearfix */
       }
 
       .kolom {
@@ -73,14 +74,17 @@
         border: 1px solid #bfdbfe;
         min-height: 200px;
         text-align: center;
+        float: left;
       }
 
       .gallery-container {
         padding: 10px;
         background-color: #f8fafc;
+        overflow: auto;
       }
 
       .gallery-item {
+        float: left;
         width: 150px;
         height: 150px;
         margin: 10px;
